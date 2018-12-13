@@ -13,4 +13,4 @@ This Wiki will contain updates on MATE. Think of if more of a change log to quic
 
 ## Misc. Information
 
-- <user dir> <-- used as a place holder within cmdline and scripts. Update based on your test location
+- '<user dir' <-- used as a place holder within cmdline and scripts. Update based on your test location
