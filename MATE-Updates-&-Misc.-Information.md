@@ -11,6 +11,10 @@ This Wiki will contain updates on MATE. Think of if more of a change log to quic
     - commandline.txt <-- All techniques invoked from the command line (cmd.exe)
     - powershell.txt <-- All techniques invoked from PowerShell (cmdline and/or ps1 script)
 
+- 03/06/2019 - MATE v2.0
+  - Certain test now allow for user input which provides flexibility and better aligns with Atomic Red Team tests
+    - Test that allow for user input are marked with #{...}
+
 ## Misc. Information
 
 - '<user dir' <-- used as a place holder within cmdline and scripts. Update based on your test location
